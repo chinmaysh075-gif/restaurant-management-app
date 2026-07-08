@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.war
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Python scripts
+generate_sql.py
+seed_data.py
+__pycache__/
